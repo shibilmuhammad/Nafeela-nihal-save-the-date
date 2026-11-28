@@ -2443,3 +2443,27 @@ body.initial-lock {
 .creator-phone-link:hover {
   color: #8C1628;
 }
+
+/* Lineage & Badge styling for host family and lineage */
+.blessed-event-badge {
+  font-family: var(--font-primary, 'Montserrat', sans-serif);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: #8C6226;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+  display: inline-block;
+}
+
+.blessed-lineage {
+  font-family: var(--font-serif, 'Playfair Display', serif);
+  font-size: clamp(0.76rem, 2.3vw, 0.85rem);
+  line-height: 1.45;
+  color: #551222;
+  margin: 2px 0 6px 0;
+  max-width: 320px;
+  font-style: italic;
+  opacity: 0.92;
+  text-align: center;
+}

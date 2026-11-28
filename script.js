@@ -1,8 +1,9 @@
 /**
  * Premium Joint Wedding Invitation Website — Interactive Logic
- * Couples: Mohammad Sinan UP & Mubhasira • Safanath UP & Thajuddin P
- * Features: Curtain Opening Video Synchronizer, Cinematic Text Reveal,
- * Luxury Background Music Player, Real-time Countdown & Google Calendar Export.
+ * Two Nikahs. One Celebration
+ * Couples: Fathimathul Nafeela & Mohammed Zunaid • Mohammed Nihal & Shaima
+ * Hosts: Mr. Mohammed Iqbal & Mrs. Parveen Zohara (Katipalla)
+ * Date: Sunday, 17 January 2027 • Royal Palace, Ganjimutt, Mangalore
  */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -170,7 +171,7 @@ function initFloatingMusicPlayer() {
 }
 
 /* ==========================================================================
-   3. REAL-TIME COUNTDOWN TIMER (10 January 2027 at 6:00 PM)
+   3. REAL-TIME COUNTDOWN TIMER (17 January 2027 at 11:00 AM)
    ========================================================================== */
 function initWeddingCountdown() {
   const daysEl = document.getElementById('days');
@@ -179,8 +180,8 @@ function initWeddingCountdown() {
   const secondsEl = document.getElementById('seconds');
   if (!daysEl || !hoursEl || !minutesEl || !secondsEl) return;
 
-  // Target Date: 10 January 2027 18:00:00 (Local Time)
-  const targetDate = new Date('2027-01-10T18:00:00+05:30').getTime();
+  // Target Date: 17 January 2027 11:00:00 (Local Time)
+  const targetDate = new Date('2027-01-17T11:00:00+05:30').getTime();
 
   function updateTimer() {
     const now = new Date().getTime();
@@ -255,10 +256,10 @@ function initCalendarAndSharing() {
   if (saveAllBtn) {
     saveAllBtn.addEventListener('click', () => {
       generateGoogleCalendarLink(
-        'Joint Wedding Reception — Mohammad Sinan & Mubhasira • Safanath & Thajuddin',
-        'Sagar Auditorium, Panemangalore',
-        '2027-01-10T18:00:00',
-        '2027-01-10T23:00:00'
+        'Joint Wedding Celebrations & Feast — Nafeela & Zunaid • Nihal & Shaima',
+        'Royal Palace, Tenkayedapadavu, Ganjimutt, Mangalore',
+        '2027-01-17T11:00:00',
+        '2027-01-17T14:30:00'
       );
     });
   }
@@ -270,13 +271,15 @@ function initCalendarAndSharing() {
     if (btn) {
       btn.addEventListener('click', () => {
         const shareText = encodeURIComponent(
-          `*Joint Wedding Invitation*\n\n` +
-          `With the blessings of Allah, we cordially invite you and your family to celebrate the wedding ceremonies of:\n\n` +
-          `✦ *Mohammad Sinan UP* & *Mubhasira*\n` +
-          `✦ *Safanath UP* & *Thajuddin P*\n\n` +
-          `📅 *08 Jan 2027* — Nikkah (A&B Juma Masjid, Kunthoor)\n` +
-          `📅 *09 Jan 2027* — Mehendi (Kaje House, Kunthoor)\n` +
-          `📅 *10 Jan 2027* — Wedding Reception (Sagar Auditorium, Panemangalore)\n\n` +
+          `*Two Nikahs. One Celebration — Joint Wedding Invitation*\n\n` +
+          `With the blessings of Allah, Mr. Mohammed Iqbal & Mrs. Parveen Zohara (Katipalla) cordially invite you and your family to celebrate the double Nikah ceremonies of their beloved children:\n\n` +
+          `✦ *Fathimathul Nafeela* & *Mohammed Zunaid*\n` +
+          `✦ *Mohammed Nihal* & *Shaima*\n\n` +
+          `📅 *Sunday, 17 January 2027*\n` +
+          `⏰ *11:00 AM* — First Nikah (Fathimathul Nafeela & Mohammed Zunaid)\n` +
+          `⏰ *11:30 AM* — Second Nikah (Mohammed Nihal & Shaima)\n` +
+          `⏰ *Till 2:30 PM* — Grand Shared Reception & Wedding Feast\n` +
+          `📍 *Royal Palace*, Tenkayedapadavu, Ganjimutt, Mangalore\n\n` +
           `Kindly view our digital wedding invitation and find directions here:\n${window.location.href}`
         );
         window.open(`https://api.whatsapp.com/send?text=${shareText}`, '_blank');
