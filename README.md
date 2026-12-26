@@ -59,5 +59,11 @@ A luxury cinematic mobile-first digital wedding invitation website for:
 
 ---
 
+### **Contact**
+* **+91 74111 61425** — [Call](tel:+917411161425) | [WhatsApp](https://wa.me/917411161425)
+* **+91 74111 51425** — [Call](tel:+917411151425) | [WhatsApp](https://wa.me/917411151425)
+
+---
+
 ### **Design & Development**
 * Built with love by **[Invitegram](https://wa.me/918086812602)** (+91 80868 12602).

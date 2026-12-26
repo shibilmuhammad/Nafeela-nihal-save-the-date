@@ -2467,3 +2467,102 @@ body.initial-lock {
   opacity: 0.92;
   text-align: center;
 }
+
+/* Family Contact Info in Footer Arch Card */
+.final-contact-section {
+  margin-top: 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.final-contact-section .final-soft-divider {
+  margin-bottom: 16px;
+}
+
+.final-contact-heading {
+  font-family: var(--font-display, var(--font-serif));
+  font-size: 0.64rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #8C1628;
+  font-weight: 600;
+  margin: 0 0 12px 0;
+}
+
+.final-contact-list {
+  width: 100%;
+  max-width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.final-contact-row {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  background: rgba(255, 251, 245, 0.72);
+  border: 1px solid rgba(184, 142, 75, 0.3);
+  border-radius: 8px;
+}
+
+.final-contact-number {
+  font-family: var(--font-primary, 'Montserrat', sans-serif);
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: #3B0411;
+  font-variant-numeric: tabular-nums;
+}
+
+.final-contact-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-contact-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(184, 142, 75, 0.45);
+  background: #FFFBF5;
+  color: #7A583A;
+  font-family: var(--font-display, var(--font-serif));
+  font-size: 0.58rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: all 0.25s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.btn-contact-pill:hover {
+  background: #8C1628;
+  color: #FFF9F2;
+  border-color: #8C1628;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(140, 22, 40, 0.2);
+}
+
+.btn-contact-wa:hover {
+  background: #25D366;
+  border-color: #25D366;
+  color: #FFFFFF;
+  box-shadow: 0 4px 10px rgba(37, 211, 102, 0.25);
+}
+
+.contact-pill-icon {
+  width: 12px;
+  height: 12px;
+  flex-shrink: 0;
+}
